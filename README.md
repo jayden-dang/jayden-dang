@@ -1,29 +1,26 @@
-<h3 align="center">👋   Hello! I'm Vu   👋 <br/> "Dang Quang Vu" </h3>
-<h3 align="center">👋  Senior Software Engineer at CommandOSS - Mysten Labs 👋  <br/>   <a href="https://www.linkedin.com/in/jayden-dangvu/" target="_blank" >Linked In</a></h3>
+# Hi, I'm Jayden Dang 👋
 
+**Senior Software Engineer · Applied AI & Agentic Systems · AI Infrastructure**
 
-<div id="badges" align="center">
-  <a href="https://twitter.com/jayden_dangvu" target="_blank" >
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
-  <a href="https://youtube.com/@jaydendangvu" target="_blank" >
-    <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
-  </a>
-  <a href="https://facebook.com/jayden.dangvu" target="_blank" >
-    <img src="https://img.shields.io/badge/Facebook-black?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Badge"/>
-  </a>
-  <a href="https://t.me/jayden_dangvu" target="_blank" >
-    <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
-  </a>
-  <br/>
-</div>
+I work at the intersection of AI, distributed systems, and developer experience. I enjoy turning complex technical problems into practical solutions that people can use.
 
----
-**About Me**
-- I'm a **Senior Software Engineer at CommandOss - Mysten Labs** with 8 years of experience in the web3 space. I've worked with a variety of platforms and ecosystems like Ethereum, Solana, Near, Aptos, Sui, and more. I've been lucky enough to be the lead instructor for several web3 programming courses run by major foundations in Vietnam, including Mysten Labs (Sui Foundation), NEAR Foundation, and Algorand Foundation.
+At Sui Foundation, my work has focused on infrastructure for AI agents, including agent payments, memory systems, API gateways, and integrations. I primarily work with Rust and TypeScript.
 
----
-Find me around the web:
------------------------
-- Learning in public on <a href="https://youtube.com/@jaydendangvu" target="_blank" >Youtube</a>
------------------------
+## What I'm interested in
+
+- **Applied AI and agentic systems** — building and deploying useful AI systems.
+- **AI infrastructure** — agent integrations, memory, payments, APIs, and MCP.
+- **Distributed systems** — designing backend infrastructure and developer tools.
+- **Developer experience and education** — helping developers understand and adopt technology.
+
+My background also includes technical leadership, product ownership, and developer relations. I've helped educate over 2,000 students and contributed to technical education across the Sui, NEAR, Aptos, and EVM ecosystems.
+
+## Featured work
+
+- [Rust Microservices Monorepo](https://github.com/jayden-dang/rust-microservices-monorepo) — a Rust microservices project shared alongside my backend development learning series.
+
+I'm also exploring how AI can support human-to-human learning through interactive lessons and tools for educators.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/jayden-dangvu/) · [Website](https://jaydendang.com) · [YouTube](https://youtube.com/@jaydendangvu) · [X](https://twitter.com/jayden_dangvu) · [Telegram](https://t.me/jayden_dangvu) · [Facebook](https://facebook.com/jayden.dangvu)
