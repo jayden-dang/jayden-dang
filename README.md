@@ -15,10 +15,6 @@ At Sui Foundation, my work has focused on infrastructure for AI agents, includin
 
 My background also includes technical leadership, product ownership, and developer relations. I've helped educate over 2,000 students and contributed to technical education across the Sui, NEAR, Aptos, and EVM ecosystems.
 
-## Featured work
-
-- [Rust Microservices Monorepo](https://github.com/jayden-dang/rust-microservices-monorepo) — a Rust microservices project shared alongside my backend development learning series.
-
 I'm also exploring how AI can support human-to-human learning through interactive lessons and tools for educators.
 
 ## Connect
